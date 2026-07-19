@@ -1,0 +1,14 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+
+.venv/
+venv/
+env/
+
+data/corn_climate_risk_futures_daily_master.csv
+data/*.zip
+results/generated/
